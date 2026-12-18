@@ -74,7 +74,7 @@
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="60" alt="csharp logo" />
   <img width="15" />
-  <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" width="15" height="15"/>
+  <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" width="60" height="60"/>
   <img width="15" />
 </div>
 

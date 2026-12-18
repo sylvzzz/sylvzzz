@@ -76,6 +76,8 @@
   <img width="15" />
   <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" width="60" height="60"/>
   <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="60" alt="php logo" />
+  <img width="15" />
 </div>
 
 ###

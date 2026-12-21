@@ -20,7 +20,7 @@
 
 ###
 
-<p align="left">I´m a software engineering student at <strong>42 Lisboa</strong> and currently looking for an oppurtunity in Cloud/DevOps, Backend or AI Engineer. Currently focusing on the 42 curriculum project <a href="https://github.com/denysbp/Agent-Smith" target="_blank"> agent-smith</a> wich consists in building a coding agent from scratch, something similar to Claude Code, Codex, OpenCode etc, opening us to to wonders of MCP, Tool calling and AI Automation</p>
+<p align="left">I´m a software engineering student at <strong>42 Lisboa</strong> and currently looking for an oppurtunity in Cloud/DevOps, Backend or AI Engineer. Currently focusing on the 42 curriculum project <a href="https://github.com/denysbp/Agent-Smith" target="_blank"> agent-smith</a>.</p>
 
 <p align="left">Experienced with C, Python, Go, JavaScript/TypeScript, Docker, MySQL/PostgreSQL, Google Cloud and networking.</p>📩 For more info check 
 <a href="https://sylvzzz.dev" target="_blank" >my website (trust me, you wont regret checking it out)</a></p>
